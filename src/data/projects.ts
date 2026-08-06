@@ -28,5 +28,15 @@ export const PROJECTS: Project[] = [
     externalUrl: 'https://github.com/shiyunnnx/generative-ui',
     gradient: 'from-yellow-400 via-red-400 to-pink-500',
     image: '/generative-ui.webp',
+  },
+  {
+    id: 3,
+    title: 'Search Jobs',
+    description:
+      'A job search tool that uses the Ashby and Greenhouse APIs to find and filter jobs. Cached and refreshed every hour.',
+    tech: ['Next.js', 'React'],
+    externalUrl: 'https://jobs-red-eta.vercel.app/',
+    gradient: 'from-yellow-400 via-red-400 to-pink-500',
+    image: '/search-job.webp',
   }
 ]
